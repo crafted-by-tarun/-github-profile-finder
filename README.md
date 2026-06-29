@@ -1,16 +1,137 @@
-# React + Vite
+# GitHub Profile Finder
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A modern React application that allows users to search for any GitHub profile and instantly view detailed information such as followers, repositories, bio, location, and more.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🔗 https://github-profile-finder-7htsi9j5z-genix3.vercel.app
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the Oxlint configuration
+- 🔍 Search any GitHub user
+- 👤 View profile picture, name, and bio
+- 📍 Display location and company
+- 👥 Followers & Following count
+- 📦 Public repositories count
+- 📅 Account creation date
+- 🔗 Direct link to GitHub profile
+- ⚡ Fast and responsive UI
+- 🎨 Clean modern interface
+- ⏳ Loading animation while fetching data
+- ❌ Handles invalid usernames gracefully
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+---
+
+## 🛠️ Built With
+
+- React.js
+- Vite
+- JavaScript (ES6+)
+- CSS3
+- GitHub REST API
+- React Loader Spinner
+
+---
+
+## 📸 Screenshots
+
+> Add screenshots of your application here.
+
+Example:
+
+```
+screenshots/
+├── home.png
+└── search-result.png
+```
+
+---
+
+## 📦 Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/crafted-by-tarun/-github-profile-finder.git
+```
+
+Navigate to the project
+
+```bash
+cd -github-profile-finder
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Run the development server
+
+```bash
+npm run dev
+```
+
+Build for production
+
+```bash
+npm run build
+```
+
+---
+
+## 📂 Project Structure
+
+```
+github-profile-finder/
+│
+├── public/
+├── src/
+│   ├── assets/
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+│
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+---
+
+## 💡 Future Improvements
+
+- Dark / Light Mode
+- Repository List
+- Repository Search
+- Recent Activity
+- Organization Details
+- Contribution Graph
+- Better Error Handling
+
+---
+
+## 🤝 Contributing
+
+Contributions, issues, and feature requests are welcome.
+
+Feel free to fork the repository and submit a pull request.
+
+---
+
+## 📄 License
+
+This project is open source and available under the MIT License.
+
+---
+
+## 👨‍💻 Author
+
+**Tarun**
+
+GitHub: https://github.com/crafted-by-tarun
+
+If you found this project useful, consider giving it a ⭐ on GitHub!
